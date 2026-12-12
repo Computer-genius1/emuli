@@ -105,7 +105,7 @@ struct ContentView: View {
                 .shadow(color: .black.opacity(0.65), radius: 35, y: 22)
 
             ZStack {
-                wallpaper. clipShape(RoundedRectangle(cornerRadius: phoneWidth * 0.115, style: .continuous))
+                wallpaper.clipShape(RoundedRectangle(cornerRadius: phoneWidth * 0.115, style: .continuous))
 
                 VStack(spacing: 0) {
                     statusBar
