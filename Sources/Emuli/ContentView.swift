@@ -240,7 +240,7 @@ struct ContentView: View {
             }
         }
         .padding(9)
-        .background(.ultraThinMaterial.opacity(0.7), in: RoundedRectangle(cornerRadius: 19, style: .continuous))
+        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 19, style: .continuous))
     }
 
     private var footer: some View {
@@ -293,7 +293,7 @@ struct ContentView: View {
             .navigationTitle("Device profiles")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     Button("Done") { showingProfilePicker = false }
                 }
             }
